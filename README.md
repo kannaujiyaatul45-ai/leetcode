@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0263-ugly-number) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0397-integer-replacement) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0070-climbing-stairs) |
 | [0397-integer-replacement](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0397-integer-replacement) |
 | [1137-n-th-tribonacci-number](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
