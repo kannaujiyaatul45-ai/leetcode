@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3151-special-array-i](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3151-special-array-i) |
 | [3524-find-x-value-of-array-i](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3842-toggle-light-bulbs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Dynamic Programming
 |  |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Counting Sort
 |  |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -348,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/0415-add-strings) |
 | [1260-shift-2d-grid](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/1260-shift-2d-grid) |
+| [3842-toggle-light-bulbs](https://github.com/kannaujiyaatul45-ai/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
